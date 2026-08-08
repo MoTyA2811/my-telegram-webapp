@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        body {
+            background-color: #0b0711;
+            font-family: sans-serif;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+            border-radius: 12px;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 16px;
+            text-decoration: none;
+            position: relative;
+        }
+
+        .btn::after {
+            content: "↗";
+            position: absolute;
+            right: 15px;
+        }
+
+        .red { background-color: #d94148; }
+        .green { background-color: #4eb053; }
+        .purple { background-color: #6b5cd8; }
+    </style>
+</head>
+<body>
+
+    <a href="https://t.me/your_link_1" class="btn red">💻 Приемка лк</a>
+    <a href="https://t.me/your_link_2" class="btn green">🌐 Выплаты/Сотрудничество</a>
+    <a href="https://t.me/your_link_3" class="btn purple">💠 Наш канал с отзывами</a>
+
+    <script>
+        Telegram.WebApp.ready();
+        Telegram.WebApp.expand();
+    </script>
+</body>
+</html>
